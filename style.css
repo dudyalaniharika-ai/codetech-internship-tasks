@@ -1,0 +1,68 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    text-align: center;
+}
+
+/* Navbar */
+nav {
+    background: black;
+    color: white;
+    padding: 15px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* Hero */
+.hero {
+    padding: 50px;
+    background: lightblue;
+}
+
+.btn {
+    padding: 10px 20px;
+    background: orange;
+    color: white;
+    text-decoration: none;
+}
+
+/* Courses */
+.course-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.course {
+    border: 1px solid gray;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* Progress Bar */
+.progress-bar {
+    width: 50%;
+    height: 20px;
+    background: #ddd;
+    margin: auto;
+}
+
+#progress {
+    height: 100%;
+    width: 0%;
+    background: green;
+}
+@media (max-width: 600px) {
+    .course-container {
+        flex-direction: column;
+    }
+
+    iframe {
+        width: 90%;
+    }
+}

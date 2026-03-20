@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Quiz Login</title>
+<link rel="stylesheet" href="design.css">
+</head>
+
+<body>
+
+<div class="quiz-container">
+
+<h1>Quiz Login</h1>
+
+<input type="text" id="username" placeholder="Enter your name">
+
+<br><br>
+
+<button onclick="startQuiz()">Start Quiz</button>
+
+</div>
+
+<script>
+
+function startQuiz(){
+
+let name = document.getElementById("username").value;
+
+if(name === ""){
+alert("Please enter your name");
+return;
+}
+
+localStorage.setItem("quizUser", name);
+
+window.location.href = "home.html";
+
+}
+
+</script>
+
+</body>
+</html>
